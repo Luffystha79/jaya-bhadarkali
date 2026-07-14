@@ -1,0 +1,461 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* Body */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navigation */
+
+.navbar{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#a81818;
+    padding:20px 80px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+}
+.navbar ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration:none;
+    color: white;
+}
+
+.logo img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo h2{
+    color: white;
+    font-size: 28px;
+}
+
+.mobile-logo{
+    display:none;
+}
+
+.navbar li{
+
+    margin-left:30px;
+
+}
+
+/* Mobile Menu */
+
+.menu-toggle,
+.close-menu{
+    display:none;
+}
+
+.dark{
+    background:#111;
+    color:white;
+}
+
+.dark section{
+    background:#111;
+    color:white;
+}
+
+.dark h1,
+.dark h2,
+.dark p,
+.dark a{
+    color:white;
+}
+
+.dark .navbar{
+    background:#000;
+}
+
+.dark footer{
+    background:#000;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+
+}
+
+.navbar a:hover{
+    color:gold;
+
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    background:url("images/temple1.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+
+.overlay{
+    background:rgba(0,0,0,.5);
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+
+.overlay h1{
+    font-size:clamp(30px, 5vw, 60px);
+}
+
+
+.overlay p{
+    margin:20px;
+    font-size:22px;
+}
+
+.btn{
+    background:gold;
+    color:black;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+#topBtn{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    padding:15px;
+    border:none;
+    background:#a81818;
+    color:white;
+    font-size:20px;
+    border-radius:50%;
+    cursor:pointer;
+    display:none;
+
+}
+
+#darkModeBtn{
+    position:fixed;
+    bottom:100px;
+    right:30px;
+    padding:15px;
+    border:none;
+    background:black;
+    color:white;
+    border-radius:50%;
+    cursor:pointer;
+
+}
+
+.btn:hover{
+    background:orange;
+}
+
+/* Sections */
+section{
+    padding:5vw;
+    text-align:center;
+
+}
+
+section h2{
+    color:#8B0000;
+    margin-bottom:20px;
+    font-size:30px;
+
+}
+
+/* Gallery */
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+
+}
+
+.gallery img{
+    width:100%;
+    max-width:350px;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    transition:.3s;
+
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+
+}
+
+/* Contact Page */
+.contact-info{
+    margin:30px auto;
+    font-size:18px;
+
+}
+/* Image Lightbox */
+
+.lightbox{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    cursor:pointer;
+
+}
+
+#lightboxImg{
+    max-width:95%;
+    max-height:95%;
+    object-fit:contain;
+    border-radius:10px;
+
+}
+
+.close{
+
+    position:absolute;
+    top:20px;
+    right:35px;
+    color:white;
+    font-size:40px;
+    cursor:pointer;
+
+}
+
+.contact-form{
+    width:500px;
+    max-width:90%;
+    margin:30px auto;
+
+}
+
+
+.contact-form input{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+
+}
+
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contact {
+    padding-bottom: 20px;
+}
+
+.map-section {
+    padding-top: 20px;
+}
+
+.contact-form textarea{
+    resize:none;
+
+}
+
+.contact-form button{
+    border:none;
+    cursor:pointer;
+
+}
+
+/* Footer */
+footer{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+
+}
+
+
+@media(max-width:768px){
+
+    .menu-toggle{
+        display:block;
+        font-size:30px;
+        cursor:pointer;
+        color:white;
+        z-index:1001;
+    }
+
+
+    .close-menu{
+    display:none;
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+    z-index:1002;
+}
+
+
+    .navbar{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:20px;
+        position:relative;
+    }
+
+
+    /* Mobile Menu Box */
+    #nav-links{
+        position:fixed;
+        top:0;
+        right:-250px;
+        width:250px;
+        height:100vh;
+        background:rgb(240,133,133);
+
+        display:flex;
+        flex-direction:column;
+        align-items:flex-start;
+
+        padding:20px;
+        padding-top:40px;
+
+        margin:0;
+        gap:0;   
+
+        transition:0.4s;
+        z-index:1000;
+    }
+
+
+    #nav-links.show{
+        right:0;
+    }
+
+
+    /* Logo inside menu */
+    .mobile-logo{
+        display:flex;
+        justify-content:flex-start;
+        align-items:flex-start;
+        width:100%;
+        margin-bottom:50px;
+    }
+
+
+    .mobile-logo img{
+        width:55px;
+        height:60px;
+        border-radius:50%;
+        object-fit:cover;
+    }
+
+
+
+    /* Menu Items */
+    #nav-links li{
+        width:100%;
+        list-style:none;
+        margin:0;
+        padding:10px 0;
+        text-align:left;
+        border-bottom:1px solid rgb(10,9,9);
+    }
+
+
+
+    #nav-links li a{
+        display:block;
+        width:100%;
+        color:rgb(19,17,17);
+        text-decoration:none;
+        font-size:18px;
+        text-align:left;
+    }
+
+
+    .gallery{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+        justify-items:center;
+    }
+
+
+    .gallery img{
+        width:150px;
+        height:120px;
+        object-fit:cover;
+    }
+
+
+    section{
+        padding:50px 20px;
+    }
+
+}
+
+
